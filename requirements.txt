@@ -1,0 +1,5 @@
+streamlit>=1.38.0
+psycopg2-binary>=2.9.9
+gigachat>=0.1.35
+pandas>=2.2.0
+python-dotenv>=1.0.1
