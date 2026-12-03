@@ -36,7 +36,7 @@ b2b-retention-copilot/
 
 ### 1. Клонируйте репозиторий и установите зависимости
 ```bash
-git clone https://github.com
+git clone https://github.com/poltorakevgnew172/b2b-retention-copilot
 cd b2b-retention-copilot
 python -m pip install -r requirements.txt
 ```
